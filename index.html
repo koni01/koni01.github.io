@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koni Dwi Prasetya — Remote Sensing &amp; Geospatial AI</title>
+<meta name="description" content="Remote sensing scientist using Sentinel-1/2, deep learning, Google Earth Engine and GIS for practical land and environmental monitoring.">
+<style>
+  :root{
+    --ink:#1e2a26; --muted:#5a6b63; --accent:#2e6b4f; --accent-soft:#e7f0ea;
+    --card:#ffffff; --bg:#f7f8f6; --line:#dde5df; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.65}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px}
+  .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--accent);font-weight:700}
+  h1{font-size:2.5rem;line-height:1.15;margin:.35em 0 .3em}
+  .lede{font-size:1.13rem;color:var(--muted);max-width:42em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;border:1px solid var(--accent)}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{color:var(--accent);background:transparent}
+  nav{position:sticky;top:0;background:rgba(247,248,246,.94);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:22px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  nav a{color:var(--ink);font-weight:600;font-size:.95rem}
+  section{padding:42px 0 8px}
+  h2{font-size:1.55rem;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 22px;max-width:44em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card h3{margin:.1em 0 .45em;font-size:1.08rem;line-height:1.35}
+  .card p{margin:0 0 12px;color:var(--muted);font-size:.97rem}
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);
+       border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700;margin:0 6px 8px 0}
+  .meta{font-size:.88rem;color:var(--muted)}
+  ul.clean{list-style:none;padding:0;margin:0}
+  ul.clean li{padding:14px 0;border-bottom:1px solid var(--line)}
+  ul.clean li:last-child{border-bottom:none}
+  .when{color:var(--accent);font-weight:700;font-size:.9rem}
+  .skills{display:flex;flex-wrap:wrap;gap:9px}
+  .skills span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.93rem}
+  footer{padding:48px 0 56px;color:var(--muted);font-size:.94rem}
+  @media (max-width:560px){h1{font-size:2rem}header{padding-top:44px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#work">Work</a><a href="#publications">Publications</a>
+  <a href="#experience">Experience</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="eyebrow">Remote Sensing · Geospatial AI · Earth Observation</div>
+  <h1>Koni Dwi Prasetya</h1>
+  <p class="lede">I am a remote sensing scientist based in Indonesia. I completed my
+  PhD at National Central University, Taiwan, where my work focused on using
+  satellite images to follow land change over time — in particular, monitoring
+  coal mining areas and whether reclaimed land is recovering as it should.</p>
+  <p class="lede">Most of my work is practical and applied: combining Sentinel-1
+  radar and Sentinel-2 optical imagery, deep learning and classical machine
+  learning, Google Earth Engine, and GIS tools to turn regular satellite
+  observations into information that can support better care of land and
+  the environment.</p>
+  <div class="cta">
+    <a class="btn primary" href="cv.html">View CV</a>
+    <a class="btn ghost" href="https://github.com/koni01">GitHub</a>
+    <a class="btn ghost" href="mailto:konilead@gmail.com">Email me</a>
+  </div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="sub">Portfolio pieces built from my own research and monitoring
+  workflows. Each one is meant to be repeatable, explainable, and useful
+  for regular environmental monitoring.</p>
+  <div class="grid">
+
+    <div class="card">
+      <span class="tag">Deep learning</span><span class="tag">Sentinel-1 + 2</span>
+      <h3>Coal mining and reclamation monitoring, Tapin, Kalimantan</h3>
+      <p>A U-Net workflow fusing Sentinel-1 SAR and Sentinel-2 multispectral
+      imagery from 2016–2021 to follow mining and reclamation areas over time
+      and support reclamation compliance assessment.</p>
+      <p class="meta"><a href="https://github.com/koni01/koni.github.io">Repository</a> ·
+      <a href="https://doi.org/10.3390/rs17061090">Paper</a></p>
+    </div>
+
+    <div class="card">
+      <span class="tag">Deep learning</span><span class="tag">Topsoil / subsoil</span>
+      <h3>Reclamation compliance from topsoil and subsoil mapping</h3>
+      <p>Multitemporal spatial analytics that map topsoil, subsoil, vegetation,
+      coal body, and water, then summarise reclamation versus disturbance
+      across mining permits in Kalimantan, 2016–2021.</p>
+      <p class="meta"><a href="https://doi.org/10.3390/rs17203477">Paper</a></p>
+    </div>
+
+    <div class="card">
+      <span class="tag">Random Forest</span><span class="tag">Sentinel-2</span>
+      <h3>Surface change around an open-pit mine, Zambia</h3>
+      <p>A workflow that first highlights where the surface changed over
+      21 days, then classifies vegetation, water, and bare ground / mine
+      surface to see what changed into what. Screening candidates for
+      follow-up, presented with honest limits.</p>
+      <p class="meta"><a href="https://github.com/koni01/Technical-Assignment">Repository</a></p>
+    </div>
+
+    <div class="card">
+      <span class="tag">Google Earth Engine</span><span class="tag">NDVI</span>
+      <h3>Annual NDVI monitoring for reclamation areas</h3>
+      <p>A simple Earth Engine workflow for year-by-year vegetation
+      monitoring of mine-reclamation areas with Sentinel-2, so recovery
+      can be followed regularly at low cost.</p>
+      <p class="meta">Code prepared; repository being set up.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag">Google Earth Engine</span><span class="tag">Sentinel-1 SAR</span>
+      <h3>SAR flood screening through cloud cover</h3>
+      <p>A Sentinel-1 VV workflow that compares backscatter before and
+      after an event to highlight newly flooded areas — a first look
+      when clouds block optical images, checked against local reports.</p>
+      <p class="meta">Code prepared; repository being set up.</p>
+    </div>
+
+  </div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <ul class="clean">
+    <li><strong>Prasetya, K.D.; Tsai, F.</strong> Deep Learning-Based
+    Multitemporal Spatial Analytics for Assessing Reclamation Compliance of
+    Coal Mining Permits in Kalimantan with Satellite Images.
+    <em>Remote Sensing</em> 2025, <em>17</em>, 3477.
+    <a href="https://doi.org/10.3390/rs17203477">doi.org/10.3390/rs17203477</a></li>
+    <li><strong>Prasetya, K.D.; Tsai, F.</strong> Multitemporal Spatial
+    Analysis for Monitoring and Classification of Coal Mining and
+    Reclamation. <em>Remote Sensing</em> 2025, <em>17</em>, 1090.
+    <a href="https://doi.org/10.3390/rs17061090">doi.org/10.3390/rs17061090</a></li>
+    <li>Doctorina, Rukmi &amp; Prasetya (2024). Forest cover change and
+    carbon stock assessment in East Java. <em>GEOMATE Journal</em> 27(122),
+    20–27.</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ul class="clean">
+    <li><span class="when">2026</span> — Postdoctoral Researcher, National
+    Taipei University of Technology. Erosion monitoring with remote sensing.</li>
+    <li><span class="when">2020–2026</span> — Doctoral Researcher, Centre for
+    Space and Remote Sensing Research, National Central University, Taiwan.
+    PhD in Environmental Science and Technology (Remote Sensing);
+    dissertation on multitemporal spatial analytics for reclamation
+    compliance in coal mining permits, Kalimantan.</li>
+    <li><span class="when">2019–2020</span> — Lecturer in GIS and surveying,
+    Politeknik Sinar Mas Berau Coal, Indonesia.</li>
+    <li><span class="when">2016–2018</span> — Hydrographic and field surveyor
+    in Indonesia, including work for the Ministry of Social Affairs.</li>
+  </ul>
+  <p class="sub" style="margin-top:18px">Certifications: GIS Associate Expert
+  and Senior Terrestrial Survey Expert (BNSP, Indonesia, 2026–2031).
+  Education: M.Eng. and B.Eng. in Geomatics Engineering, Institut Teknologi
+  Sepuluh Nopember.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Tools I work with</h2>
+  <div class="skills">
+    <span>Python</span><span>PyTorch · U-Net</span><span>Google Earth Engine</span>
+    <span>Sentinel-1 SAR</span><span>Sentinel-2</span><span>Land-cover classification</span>
+    <span>Multitemporal change detection</span><span>GIS · QGIS</span>
+    <span>PostGIS / spatial SQL</span><span>GDAL · Rasterio · GeoPandas</span>
+  </div>
+</div></section>
+
+<section id="cv"><div class="wrap">
+  <h2>CV</h2>
+  <p class="sub">My full CV, with education, experience, publications, and
+  certifications.</p>
+  <a class="btn primary" href="cv.html">View CV</a>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="sub">I am interested in full-time, long-term remote roles in
+  applied Earth observation and geospatial research. The best way to
+  reach me is <a href="mailto:konilead@gmail.com">konilead@gmail.com</a>.
+  My code is on <a href="https://github.com/koni01">github.com/koni01</a>.</p>
+</div></section>
+
+<footer><div class="wrap">
+  Koni Dwi Prasetya · Remote sensing &amp; geospatial AI · Indonesia
+</div></footer>
+
+</body>
+</html>
