@@ -1,0 +1,52 @@
+Dataset: 178 samples, 13 features, 3 classes [np.str_('class_0'), np.str_('class_1'), np.str_('class_2')]
+Class counts: {0: 59, 1: 71, 2: 48}
+Missing values: 0
+
+Feature summary (mean by class):
+cultivar                            0       1       2
+alcohol                         13.74   12.28   13.15
+malic_acid                       2.01    1.93    3.33
+ash                              2.46    2.24    2.44
+alcalinity_of_ash               17.04   20.24   21.42
+magnesium                      106.34   94.55   99.31
+total_phenols                    2.84    2.26    1.68
+flavanoids                       2.98    2.08    0.78
+nonflavanoid_phenols             0.29    0.36    0.45
+proanthocyanins                  1.90    1.63    1.15
+color_intensity                  5.53    3.09    7.40
+hue                              1.06    1.06    0.68
+od280/od315_of_diluted_wines     3.16    2.79    1.68
+proline                       1115.71  519.51  629.90
+
+Train: 133 samples | Test (held out): 45 samples
+
+5-fold cross-validation on the training set:
+  Logistic regression: 0.977 ± 0.018
+  Support vector machine (RBF): 0.993 ± 0.015
+  Random forest (300 trees): 0.985 ± 0.030
+
+Best by cross-validation: Support vector machine (RBF)
+Held-out test accuracy: 0.978
+
+Classification report (test set):
+              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        15
+     class_1       0.95      1.00      0.97        18
+     class_2       1.00      0.92      0.96        12
+
+    accuracy                           0.98        45
+   macro avg       0.98      0.97      0.98        45
+weighted avg       0.98      0.98      0.98        45
+
+Confusion matrix (rows = true, columns = predicted):
+[[15  0  0]
+ [ 0 18  0]
+ [ 0  1 11]]
+
+Random-forest feature importance (top 5):
+flavanoids         0.169
+color_intensity    0.167
+proline            0.143
+alcohol            0.130
+hue                0.101

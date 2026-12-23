@@ -1,0 +1,17 @@
+Platforms analysed: 8 of 17 reported
+Roles on analysed platforms: 52 of 74 reported (70%)
+Roles accepting US applicants: 70 of 74 (95%) — a warning sign for applicants elsewhere; eligibility must be checked per listing.
+
+Share of analysed roles by platform:
+  Alignerr: 25 (48%)
+  Weekday: 13 (25%)
+  Aligned Labs: 4 (8%)
+  micro1: 3 (6%)
+  Handshake AI: 3 (6%)
+  AfterQuery: 2 (4%)
+  Rise Data Labs: 1 (2%)
+  Mercor: 1 (2%)
+
+Advertised pay floors: median $70/hr (range $20–$200)
+Advertised pay ceilings: median $150/hr (range $70–$200)
+Note: advertised ranges are marketing ceilings as much as offers; typical pay reported by the source was $80–150/hr, median $80.
