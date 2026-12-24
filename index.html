@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koni Dwi Prasetya, PhD — Remote Sensing, Geospatial AI & Data</title>
+<meta property="og:title" content="Koni Dwi Prasetya, PhD — Remote Sensing, Geospatial AI & Data">
+<meta property="og:description" content="Satellite data, turned into decisions. Portfolio, publications and CV. Contact: konilead@gmail.com">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://koni01.github.io">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Koni Dwi Prasetya",
+"jobTitle":"Remote Sensing Scientist","email":"mailto:konilead@gmail.com",
+"url":"https://koni01.github.io","sameAs":["https://github.com/koni01"],
+"alumniOf":"National Central University, Taiwan",
+"knowsAbout":["Remote sensing","Geospatial AI","Google Earth Engine","Sentinel-1","Sentinel-2","Deep learning","Data science","AI evaluation"]}
+</script>
 <meta name="description" content="PhD remote sensing scientist: Sentinel-1/2 deep learning, Google Earth Engine, AI evaluation, data science and research analysis. Portfolio, publications and CV. Contact konilead@gmail.com">
 <style>
 :root{--ink:#12211b;--muted:#5b6f66;--green:#1e7a4f;--green2:#35b57f;--teal:#0e7c86;--amber:#e8a33d;
@@ -70,6 +82,22 @@ h2 .bar{display:block;width:56px;height:5px;border-radius:3px;background:linear-
 .contact-banner a.mail{display:inline-block;margin-top:14px;background:var(--amber);color:#231600;font-weight:800;padding:13px 30px;border-radius:999px;font-size:1.05rem}
 footer{padding:36px 0 52px;color:var(--muted);font-size:.94rem;text-align:center}
 @media(max-width:640px){h1{font-size:2.2rem}.portrait{width:200px;height:267px}header{padding:48px 0 56px}}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.service{background:linear-gradient(160deg,#ffffff,#eef6f0);border:1px solid var(--line);border-radius:18px;padding:24px}
+.service .icon{font-size:1.9rem}
+.service h3{margin:.35em 0 .4em}
+.service p{color:var(--muted);margin:0}
+.featured{background:linear-gradient(120deg,#0c1f17,#14532d 70%,#0e5a63);color:#eef6f0;border-radius:24px;padding:36px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px}
+.featured h3{font-size:1.6rem;margin:.2em 0 .4em;color:#fff}
+.featured p{color:#cfe3d6}
+.featured ul{color:#e8f3ec;padding-left:20px}
+.featured a{color:#ffd27b;font-weight:800}
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step b.num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;align-items:center;justify-content:center;font-size:1.05rem}
+.step h3{margin:.5em 0 .3em;font-size:1.05rem}.step p{color:var(--muted);margin:0;font-size:.96rem}
+@media(max-width:760px){.featured{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -184,6 +212,62 @@ footer{padding:36px 0 52px;color:var(--muted);font-size:.94rem;text-align:center
         <h3>AI-training work for PhD holders: market snapshot</h3><p>Sourced research brief with reproducible analysis: market size, real pay, and who can actually access it.</p>
         <p class="meta"><a href="https://github.com/koni01/koni01.github.io/tree/main/projects/research-analyst-remote-work-brief">Brief, data and analysis code →</a></p>
       </article>
+  </div>
+</div></section>
+
+
+<section id="services"><div class="wrap">
+  <h2><span class="bar"></span>What I can do for you</h2>
+  <p class="sub">Three ways employers and collaborators usually work with me.</p>
+  <div class="services">
+    <div class="service"><div class="icon">🛰️</div><h3>Earth observation &amp; geospatial AI</h3>
+    <p>Land-change, reclamation, flood, heat, mangrove and city-growth monitoring with
+    Sentinel-1/2, Landsat, VIIRS, deep learning and Google Earth Engine — repeatable
+    workflows, not one-off maps.</p></div>
+    <div class="service"><div class="icon">🤖</div><h3>AI evaluation by a domain expert</h3>
+    <p>Hard questions, reference answers and scoring rubrics that catch where AI models
+    overclaim in Earth and environmental science.</p></div>
+    <div class="service"><div class="icon">📊</div><h3>Data science &amp; research analysis</h3>
+    <p>Honest machine learning, reproducible analysis, and clear research briefs that
+    separate evidence from advertising.</p></div>
+  </div>
+</div></section>
+
+<section id="featured"><div class="wrap">
+  <div class="featured">
+    <div>
+      <div class="eyebrow">Featured case study</div>
+      <h3>Following mining &amp; reclamation from space, Tapin, Kalimantan</h3>
+      <p>The core of my PhD: fusing Sentinel-1 radar with Sentinel-2 optical imagery in a
+      U-Net deep-learning workflow to map mining and reclamation year by year, 2016–2021,
+      then summarising reclamation versus disturbance across permits.</p>
+      <p><a href="https://doi.org/10.3390/rs17203477">Read the paper →</a> &nbsp;·&nbsp;
+      <a href="https://github.com/koni01/koni.github.io">See the repository →</a></p>
+    </div>
+    <div>
+      <ul>
+        <li><strong>Problem:</strong> is reclaimed land really recovering?</li>
+        <li><strong>Data:</strong> Sentinel-1 SAR + Sentinel-2, 2016–2021</li>
+        <li><strong>Method:</strong> U-Net segmentation, multitemporal analytics</li>
+        <li><strong>Output:</strong> permit-level reclamation vs disturbance evidence</li>
+        <li><strong>Published:</strong> <em>Remote Sensing</em> 2025 (Q1), first author</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2><span class="bar"></span>How I work</h2>
+  <p class="sub">Quality is a process, not a claim. Every piece here follows the same steps.</p>
+  <div class="process">
+    <div class="step"><b class="num">1</b><h3>Theory first</h3>
+    <p>Why should this method work? If the mechanism is unclear, the map is decoration.</p></div>
+    <div class="step"><b class="num">2</b><h3>Reproducible code</h3>
+    <p>Scripts and READMEs anyone can rerun — no hidden manual steps.</p></div>
+    <div class="step"><b class="num">3</b><h3>Honest limits</h3>
+    <p>What the data cannot prove is written next to what they can. No overclaiming.</p></div>
+    <div class="step"><b class="num">4</b><h3>Decision-ready output</h3>
+    <p>Maps, figures and briefs that tell a busy reader what to check or do next.</p></div>
   </div>
 </div></section>
 
