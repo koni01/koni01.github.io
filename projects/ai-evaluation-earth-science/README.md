@@ -15,6 +15,39 @@ of reclamation, surface temperature as air temperature, or a flood
 extent map as a damage assessment. This set is built to catch exactly
 that.
 
+
+## Theory — why rubrics, not impressions
+
+A fluent answer can sound expert while quietly overclaiming. Scoring
+against pre-written, checkable criteria separates three different
+things: factual recall, correct mechanism, and calibrated language
+(what the data do *not* show). Keeping failure flags separate from
+points matters because in Earth observation a single overclaim —
+"NDVI rose, therefore reclamation succeeded" — can drive a wrong
+management decision even when the rest of the answer is correct.
+
+![Rubric coverage of the 12 questions](figure_rubric_coverage.svg)
+
+*Figure: real contents of `questions.json` — 12 questions, 48 rubric
+criteria, with overclaim flags on 11 of 12 items by design.*
+
+## How to read the output
+
+- **Criteria met / total** shows completeness, not trustworthiness.
+- **Flags** show trustworthiness: any `overclaim` flag means the answer
+  should not be quoted to a decision-maker without correction, however
+  many points it earned.
+- **Domain pattern** matters more than the total: a model strong on
+  indices but weak on SAR mechanism is unsafe for flood work.
+
+## Validation ideas
+
+- Have a second Earth-science expert score the same answers blind and
+  report inter-rater agreement before trusting rankings.
+- Add paraphrased variants of each question; a robust model should not
+  flip its answer when wording changes.
+- Re-check reference answers whenever sensor specifications change.
+
 ## Contents
 
 - `questions.json` — 12 original questions across remote sensing, SAR,

@@ -11,6 +11,41 @@ typical pay. For an Indonesia-based PhD it is a worthwhile side
 channel to test with a small number of applications, not a substitute
 for a full-time role.
 
+
+## Theory — how to read a job-market snapshot
+
+Advertised roles are a *signal*, not a census: aggregators lag,
+double-count, and keep filled roles visible. Pay ranges are marketing
+as much as data — the ceiling describes the best-paid specialty, so
+the median, not the maximum, is the planning number. And eligibility
+(residence, payment country, work authorisation) filters applicants
+before skill does, which is why this brief codes geography separately
+from discipline fit.
+
+![Open PhD roles and advertised pay by platform](figure_platforms.svg)
+
+*Figure: the eight analysable platforms in `platforms.csv` (52 of 74
+roles, snapshot 21 Dec 2026). Two platforms hold most openings;
+advertised ceilings reach $200/hr while typical pay is far lower.*
+
+## How to read the output
+
+- **Bar length** = concentration risk: if Alignerr pauses hiring, half
+  the visible market disappears overnight.
+- **Pay range** = advertised floor–ceiling, not an offer; budget on the
+  median ($80/hr in this snapshot).
+- **Missing platforms** (9 of 17, 22 roles) are excluded from shares,
+  so percentages describe the analysable subset only.
+
+## Validation ideas
+
+- Re-run the snapshot monthly and track whether role counts persist or
+  were one-off postings.
+- Cross-check a sample of listings on the platforms' own pages for
+  Indonesia eligibility before applying.
+- Record actual assessment-to-paid-work conversion; that, not
+  advertised pay, is the number that decides whether to continue.
+
 ## Evidence
 
 Snapshot source: AITraining.jobs' PhD roles listing as of
