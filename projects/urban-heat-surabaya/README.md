@@ -71,6 +71,45 @@ the public [Indore Urban Heat Analysis](https://github.com/Saloni1771/Indore-Urb
 project (MIT License). This implementation was written independently
 for Surabaya, with its own thresholds, period, and explanations.
 
+## Theory
+
+Built-up surfaces — asphalt, concrete, metal roofs — absorb solar
+radiation and re-radiate it as heat, while vegetation cools its
+surroundings through shading and evapotranspiration. This is the
+urban heat island effect. Landsat's thermal band measures the
+resulting land surface temperature (LST); NDVI measures how much
+green vegetation is present. Plotting one against the other usually
+shows a clear negative relationship: greener pixels are cooler.
+The greening-priority layer simply operationalises that theory —
+find pixels that are both in the hottest quartile and sparsely
+vegetated, because that is where added shade should help most.
+
+![Illustrative scatter of surface temperature against NDVI](figure_illustrative.svg)
+
+*Figure: illustrative example with synthetic data showing the
+expected pattern. It is not a Surabaya measurement; replace it with
+the real scatter chart the script prints when run.*
+
+## How to read the output
+
+- **LST map (blue → red):** relative hotspots. Compare neighbourhoods
+  with each other, not against weather-station air temperature.
+- **Heat anomaly map:** degrees above/below the study-area median —
+  the fairest "who is hottest" comparison inside one scene.
+- **Greening-priority layer (dark red):** screening candidates for
+  planting. Check land ownership, existing plans, and water access
+  before treating any pixel as a planting site.
+- **Scatter chart:** a downward slope confirms vegetation cooling in
+  this scene; a flat cloud of points would warn that something else
+  (industry, water, elevation) dominates.
+
+## Validation ideas
+
+Compare priority areas against known parks (should be cool/green),
+industrial estates (hot, low NDVI), and any local temperature or
+tree-cover records. Repeat for a single hot-season scene to see
+whether the same neighbourhoods stay hottest.
+
 ## Author
 
 Koni Dwi Prasetya — remote sensing scientist.

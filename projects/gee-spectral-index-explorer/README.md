@@ -76,6 +76,41 @@ by jerojast (MIT License). This implementation was written
 independently for reclamation monitoring, with its own index set,
 example area, and explanations.
 
+## Theory
+
+Each index is a normalised difference (or published expression) that
+isolates one surface property: NDVI contrasts near-infrared with red
+to measure greenness; NDMI contrasts near-infrared with
+shortwave-infrared to sense canopy water; BSI rises over exposed
+soil; NDWI rises over open water; NBR drops after burning or fresh
+disturbance. No single index tells the whole story — reading them
+together separates, for example, "green but dry" (NDVI up, NDMI
+down) from "genuinely recovering" (both up, BSI down).
+
+![Illustrative seasonal rhythm of NDVI, NDMI and BSI](figure_illustrative.svg)
+
+*Figure: illustrative example with synthetic data showing a typical
+seasonal rhythm. Not a Tapin measurement; the app itself draws the
+real monthly chart when run.*
+
+## How to read the output
+
+- **Median map:** where the chosen property is strongest/weakest over
+  the whole period. Switch indices and watch the same place change
+  meaning.
+- **Monthly chart:** seasonal waves are normal. Worry about level
+  shifts that persist across the same months in later years.
+- **Together:** recovery looks like NDVI and NDMI rising while BSI
+  falls; degradation is the reverse; a one-month spike is usually
+  weather or cloud-mask residue.
+
+## Validation ideas
+
+Pick a known reclaimed block, an active pit, and intact vegetation;
+their index signatures should differ in the expected directions. If
+they do not, revisit the area boundary and cloud masking before
+interpreting anything else.
+
 ## Author
 
 Koni Dwi Prasetya — remote sensing scientist.

@@ -41,6 +41,41 @@ Open https://code.earthengine.google.com, paste
 - Prepared and reviewed, but not yet run in Earth Engine; no results
   are claimed here.
 
+## Theory
+
+VIIRS Day/Night Band measures upward radiance at night. Settlements,
+roads, industry, and ports emit light; forests, farmland, and water
+mostly do not. Annual composites average out clouds, moonlight, and
+one-off events, leaving a stable picture of the lit footprint.
+Growth in lit area and brightness over a decade is therefore a
+useful proxy for urban expansion and intensification — a proxy, not
+a direct measure of population or built-up land.
+
+![Illustrative growth of lit area over a decade](figure_illustrative.svg)
+
+*Figure: illustrative example with synthetic data. Not a Jakarta
+measurement; replace with the real lit-area numbers the script
+prints after running.*
+
+## How to read the output
+
+- **Night-lights maps:** bright cores are dense urban/industrial
+  areas; the interesting change is usually at the fringe.
+- **Brightening map:** red where 2024 is brighter than 2014. Check
+  whether new brightness follows roads and housing, or a single
+  industrial site.
+- **Newly lit layer:** pixels crossing the lit threshold since 2014 —
+  candidate new development to verify against land-cover maps.
+- **Lit-area numbers:** compare years with the same threshold;
+  changing the threshold changes the hectares.
+
+## Validation ideas
+
+Compare newly lit clusters with Sentinel-2 built-up change and with
+known new towns, toll roads, or industrial estates. Areas that
+brighten without built-up change often signal lighting upgrades,
+which is itself useful information for energy planning.
+
 ## Author
 
 Koni Dwi Prasetya, PhD — remote sensing scientist.

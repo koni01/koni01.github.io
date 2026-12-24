@@ -64,6 +64,22 @@ pip install scikit-learn pandas
 python wine_classification.py
 ```
 
+## How to read the output
+
+![Confusion matrix on the held-out test set](figure_confusion_matrix.svg)
+
+*Figure: real result from running the script (seed 42). Rows are the
+true cultivar, columns the prediction. The single off-diagonal count
+is the only test error.*
+
+The diagonal dominance shows the three cultivars are chemically
+well separated. The one error (class_2 predicted as class_1) is the
+kind of case to inspect in real work: is that sample atypical, or is
+the boundary between those classes genuinely fuzzy? With only 45
+test samples, treat the 0.978 accuracy as "about 98%, give or take a
+few points" — the cross-validation spread in the README table is the
+honest uncertainty.
+
 ## Author
 
 Koni Dwi Prasetya, PhD — remote sensing scientist and data analyst.

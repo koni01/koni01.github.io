@@ -40,6 +40,39 @@ Open https://code.earthengine.google.com, paste
 - Prepared and reviewed, but not yet run in Earth Engine; no results
   are claimed here.
 
+## Theory
+
+Healthy mangrove canopy is green (high NDVI) and moist (high NDMI,
+because leaf water absorbs shortwave-infrared). When mangrove is cut,
+drained, or stressed, canopy thins: NDVI falls and NDMI usually falls
+faster, because remaining leaves hold less water. Tracking the NDMI
+trend inside a likely-mangrove mask therefore separates three
+stories that a single area number hides: recovering (rising NDMI),
+stable (flat), and thinning (falling NDMI) — each needing a different
+response, from protection to hydrological repair to replanting.
+
+![Illustrative NDMI trends for three mangrove patches](figure_illustrative.svg)
+
+*Figure: illustrative example with synthetic data. Not a Mahakam
+measurement; replace with the real yearly chart and trend map after
+running the script.*
+
+## How to read the output
+
+- **Likely-mangrove mask:** a screening extent, useful for targeting
+  field checks. Expect some other coastal vegetation inside it.
+- **Trend map (blue → red):** blue = canopy moisture rising over
+  2019–2024, red = falling. Clusters matter more than single pixels.
+- **Yearly NDMI chart:** look for direction over several years, not
+  one-year jumps, which are often rainfall or cloud artefacts.
+
+## Validation ideas
+
+Overlay known aquaculture ponds and cleared areas (should fall
+outside the mask or trend red), check intact reserve mangrove
+(should trend flat/blue), and compare a few sites with
+high-resolution imagery or field photos before reporting change.
+
 ## Author
 
 Koni Dwi Prasetya, PhD — remote sensing scientist.
