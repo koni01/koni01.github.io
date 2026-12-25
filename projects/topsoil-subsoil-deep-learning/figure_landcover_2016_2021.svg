@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460">
+<rect width="760" height="460" fill="#f4fbf7"/>
+<text x="36" y="36" font-family="sans-serif" font-size="21" font-weight="bold" fill="#073b2d">Land-cover composition, Hulu Tapin 2016–2021</text>
+<text x="36" y="58" font-family="sans-serif" font-size="13" fill="#355">Real data — Table 8 of Remote Sensing 17, 3477 (% of 8,469.30 ha)</text>
+<line x1="80" y1="380" x2="620" y2="380" stroke="#cfe3d8"/><text x="46" y="384" font-family="sans-serif" font-size="13" fill="#355">0%</text>
+<line x1="80" y1="302" x2="620" y2="302" stroke="#cfe3d8"/><text x="46" y="306" font-family="sans-serif" font-size="13" fill="#355">25%</text>
+<line x1="80" y1="225" x2="620" y2="225" stroke="#cfe3d8"/><text x="46" y="229" font-family="sans-serif" font-size="13" fill="#355">50%</text>
+<line x1="80" y1="148" x2="620" y2="148" stroke="#cfe3d8"/><text x="46" y="152" font-family="sans-serif" font-size="13" fill="#355">75%</text>
+<line x1="80" y1="70" x2="620" y2="70" stroke="#cfe3d8"/><text x="46" y="74" font-family="sans-serif" font-size="13" fill="#355">100%</text>
+<rect x="80" y="159.3" width="64" height="220.7" fill="#2e7d4f"/>
+<text x="112" y="274" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">71.2</text>
+<rect x="80" y="103.5" width="64" height="55.8" fill="#c98a3d"/>
+<text x="112" y="135" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">18.0</text>
+<rect x="80" y="97.9" width="64" height="5.6" fill="#7a4a21"/>
+<rect x="80" y="76.2" width="64" height="21.7" fill="#333333"/>
+<text x="112" y="91" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">7.0</text>
+<rect x="80" y="70.0" width="64" height="6.2" fill="#3d7ac9"/>
+<text x="112" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2016</text>
+<rect x="175" y="163.9" width="64" height="216.1" fill="#2e7d4f"/>
+<text x="207" y="276" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">69.7</text>
+<rect x="175" y="106.3" width="64" height="57.7" fill="#c98a3d"/>
+<text x="207" y="139" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">18.6</text>
+<rect x="175" y="94.8" width="64" height="11.5" fill="#7a4a21"/>
+<rect x="175" y="79.3" width="64" height="15.5" fill="#333333"/>
+<rect x="175" y="70.0" width="64" height="9.3" fill="#3d7ac9"/>
+<text x="207" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2017</text>
+<rect x="270" y="188.4" width="64" height="191.6" fill="#2e7d4f"/>
+<text x="302" y="288" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">61.8</text>
+<rect x="270" y="105.0" width="64" height="83.4" fill="#c98a3d"/>
+<text x="302" y="151" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">26.9</text>
+<rect x="270" y="83.0" width="64" height="22.0" fill="#7a4a21"/>
+<text x="302" y="98" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">7.1</text>
+<rect x="270" y="75.3" width="64" height="7.8" fill="#333333"/>
+<rect x="270" y="70.3" width="64" height="5.0" fill="#3d7ac9"/>
+<text x="302" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2018</text>
+<rect x="366" y="219.4" width="64" height="160.6" fill="#2e7d4f"/>
+<text x="398" y="304" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">51.8</text>
+<rect x="366" y="92.9" width="64" height="126.5" fill="#c98a3d"/>
+<text x="398" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">40.8</text>
+<rect x="366" y="82.4" width="64" height="10.5" fill="#7a4a21"/>
+<rect x="366" y="74.0" width="64" height="8.4" fill="#333333"/>
+<rect x="366" y="70.0" width="64" height="4.0" fill="#3d7ac9"/>
+<text x="398" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2019</text>
+<rect x="461" y="195.9" width="64" height="184.1" fill="#2e7d4f"/>
+<text x="493" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">59.4</text>
+<rect x="461" y="124.2" width="64" height="71.6" fill="#c98a3d"/>
+<text x="493" y="164" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">23.1</text>
+<rect x="461" y="88.6" width="64" height="35.6" fill="#7a4a21"/>
+<text x="493" y="110" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">11.5</text>
+<rect x="461" y="78.4" width="64" height="10.2" fill="#333333"/>
+<rect x="461" y="70.0" width="64" height="8.4" fill="#3d7ac9"/>
+<text x="493" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2020</text>
+<rect x="556" y="199.9" width="64" height="180.1" fill="#2e7d4f"/>
+<text x="588" y="294" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">58.1</text>
+<rect x="556" y="112.5" width="64" height="87.4" fill="#c98a3d"/>
+<text x="588" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">28.2</text>
+<rect x="556" y="90.8" width="64" height="21.7" fill="#7a4a21"/>
+<text x="588" y="106" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff">7.0</text>
+<rect x="556" y="79.0" width="64" height="11.8" fill="#333333"/>
+<rect x="556" y="69.7" width="64" height="9.3" fill="#3d7ac9"/>
+<text x="588" y="402" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#355">2021</text>
+<rect x="640" y="81" width="14" height="14" fill="#2e7d4f"/><text x="660" y="92" font-family="sans-serif" font-size="13" fill="#073b2d">Vegetation</text>
+<rect x="640" y="105" width="14" height="14" fill="#c98a3d"/><text x="660" y="116" font-family="sans-serif" font-size="13" fill="#073b2d">Subsoil</text>
+<rect x="640" y="129" width="14" height="14" fill="#7a4a21"/><text x="660" y="140" font-family="sans-serif" font-size="13" fill="#073b2d">Topsoil</text>
+<rect x="640" y="153" width="14" height="14" fill="#333333"/><text x="660" y="164" font-family="sans-serif" font-size="13" fill="#073b2d">Coal Body</text>
+<rect x="640" y="177" width="14" height="14" fill="#3d7ac9"/><text x="660" y="188" font-family="sans-serif" font-size="13" fill="#073b2d">Water Body</text>
+<text x="36" y="438" font-family="sans-serif" font-size="12" fill="#577">Vegetation lowest (51.8%) and subsoil highest (40.8%) in 2019; topsoil peaks (11.5%) in 2020 as reclamation expands.</text>
+</svg>
