@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="#eef6fb"/>
+<text x="36" y="36" font-family="sans-serif" font-size="22" font-weight="bold" fill="#07304a">Sentinel-1 VV backscatter: before vs flood period</text>
+<rect x="430" y="48" width="16" height="16" fill="#5b8db8"/><text x="452" y="62" font-family="sans-serif" font-size="14">Before</text>
+<rect x="530" y="48" width="16" height="16" fill="#0e7c5b"/><text x="552" y="62" font-family="sans-serif" font-size="14">After / flood</text>
+<rect x="70" y="316" width="24" height="4" fill="#5b8db8"/>
+<rect x="96" y="280" width="24" height="40" fill="#0e7c5b"/>
+<text x="70" y="345" font-family="sans-serif" font-size="12" fill="#355">-26</text>
+<rect x="128" y="309" width="24" height="11" fill="#5b8db8"/>
+<rect x="154" y="228" width="24" height="92" fill="#0e7c5b"/>
+<text x="128" y="345" font-family="sans-serif" font-size="12" fill="#355">-24</text>
+<rect x="186" y="294" width="24" height="26" fill="#5b8db8"/>
+<rect x="212" y="148" width="24" height="172" fill="#0e7c5b"/>
+<text x="186" y="345" font-family="sans-serif" font-size="12" fill="#355">-22</text>
+<rect x="244" y="258" width="24" height="62" fill="#5b8db8"/>
+<rect x="270" y="111" width="24" height="209" fill="#0e7c5b"/>
+<text x="244" y="345" font-family="sans-serif" font-size="12" fill="#355">-20</text>
+<rect x="302" y="199" width="24" height="121" fill="#5b8db8"/>
+<rect x="328" y="166" width="24" height="154" fill="#0e7c5b"/>
+<text x="302" y="345" font-family="sans-serif" font-size="12" fill="#355">-18</text>
+<rect x="360" y="144" width="24" height="176" fill="#5b8db8"/>
+<rect x="386" y="221" width="24" height="99" fill="#0e7c5b"/>
+<text x="360" y="345" font-family="sans-serif" font-size="12" fill="#355">-16</text>
+<rect x="418" y="111" width="24" height="209" fill="#5b8db8"/>
+<rect x="444" y="254" width="24" height="66" fill="#0e7c5b"/>
+<text x="418" y="345" font-family="sans-serif" font-size="12" fill="#355">-14</text>
+<rect x="476" y="166" width="24" height="154" fill="#5b8db8"/>
+<rect x="502" y="280" width="24" height="40" fill="#0e7c5b"/>
+<text x="476" y="345" font-family="sans-serif" font-size="12" fill="#355">-12</text>
+<rect x="534" y="236" width="24" height="84" fill="#5b8db8"/>
+<rect x="560" y="298" width="24" height="22" fill="#0e7c5b"/>
+<text x="534" y="345" font-family="sans-serif" font-size="12" fill="#355">-10</text>
+<rect x="592" y="287" width="24" height="33" fill="#5b8db8"/>
+<rect x="618" y="309" width="24" height="11" fill="#0e7c5b"/>
+<text x="592" y="345" font-family="sans-serif" font-size="12" fill="#355">-8</text>
+<line x1="331.0" y1="75" x2="331.0" y2="320" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5"/><text x="279.0" y="70" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c0392b">water threshold −17 dB</text>
+<text x="250" y="372" font-family="sans-serif" font-size="14" fill="#355">VV backscatter (dB) →  darker / smoother to the left</text>
+<text x="36" y="400" font-family="sans-serif" font-size="15" font-style="italic" fill="#7a3b12">Illustrative example — synthetic data, not measurements. Replace with the real histogram after running.</text></svg>
